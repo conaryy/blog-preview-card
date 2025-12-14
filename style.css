@@ -1,0 +1,98 @@
+body {
+    background-color: #ffcc00;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica,  sans-serif;
+}
+
+.page-container {
+    display: flex;
+    justify-content: center; /*perataan horizontal*/
+    align-items: center; 
+    min-height: 100vh;
+    
+}
+
+.card {
+    width: 400px;
+    background-color: white;
+    overflow: hidden;
+    border: 2px solid black;
+    border-radius: 12px;
+    transition: transform 0.3s;
+    box-shadow: 8px 8px 0 0 black;
+}
+
+.card:hover {
+    transform: translate(-5px);
+    box-shadow: 
+    0 6px 8px rgba(0, 0, 0, 0.15),
+        20px 20px 0 0 black;
+}
+
+.card-header {
+    margin: 20px 20px 0 20px;
+}
+/* bisa langsung diarahkan ke img */
+.card-header img{
+    width: 100%;
+    height:auto;
+    /* justify-content: center; */
+    
+    border-radius: 12px;
+    /* margin-top: 20px; */
+    /* border-bottom: 2px solid black; */
+
+}
+
+.card-body {
+    padding: 20px; /*garis tepi*/
+    color: #111;
+}
+.card-title {
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: #111;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+.tag {
+    display: inline-block;
+    background-color: #f4d04e ;
+    color: black;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    margin-bottom: 12px;
+}
+
+.date {
+    font-size: 0.8rem;
+    color: #6a6a66;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.description {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 25px;
+    line-height: 1.5;
+    
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    
+}
+.profile-pic {
+    width: 30px;
+    /* height: 30px; */
+    margin-right: 10px;
+
+}
